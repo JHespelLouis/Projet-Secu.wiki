@@ -2104,4 +2104,37 @@
 ```
 </details>
 
+<details>
+
+<summary> SW-01 </summary>
+
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/2c1f68ce-033d-455a-b2e4-5abdb8528296)
+
+</details>
+
+<details>
+
+<summary> SW-02 </summary>
+
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/e16a45f2-98e2-461d-8a2f-8b9bc077eb94)
+
+</details>
+
+<details>
+
+<summary> SW-03 </summary>
+
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/f13f2f0d-78cb-4f09-918b-22f827508831)
+
+</details>
+
+<details>
+
+<summary> SW-04 </summary>
+
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/fdc54cb3-1c02-49b6-8e0c-87d690ab7929)
+
+</details>
+
+
 # Difficultés rencontrées et solutions apportées
