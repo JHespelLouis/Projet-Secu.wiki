@@ -19,6 +19,7 @@
 
 ### Alasanne Wone
 
+* Elaboration de la structure générale du projet
 * Mise en place des serveurs web interne et externe
 * Certificats https
 
@@ -26,4 +27,9 @@
 
 * Réalisation du schéma d'infrastructure
 * Aide secondaire à l'élaboration de l'infrastructure globale
-* Aide secondaire à la communication avec lzs pages admin des FireWalls PfSense 
+* Aide secondaire à la communication avec les pages admin des FireWalls PfSense 
+
+### Florian Scalais
+
+* Elaboration de la structure générale du projet 
+* Aide à l'élaboration de l'infrastructure globale
