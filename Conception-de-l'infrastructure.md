@@ -1,6 +1,7 @@
 # Topologie
 
-![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/c6f14ca8-90ce-4ea6-8eee-eedb871c3af6)
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/8dd1e985-f73d-4e1f-bb77-ae6959c3d86b)
+
 
 
 
