@@ -1,7 +1,7 @@
 1. Consultations médicales personnalisées
 
-Trois médecins généralistes travaillent en
-collaboration pour offrir des consultations médicales personnalisées.
+   Trois médecins généralistes travaillent en
+   collaboration pour offrir des consultations médicales personnalisées.
 
 2. Accueil et secrétariat médical
 
