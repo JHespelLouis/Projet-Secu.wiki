@@ -2,6 +2,8 @@
 
 ## Fichiers de configuration 
 
+### Firewall
+
 <details>
 
 <summary> Firewall interne du réseau</summary>
@@ -2103,6 +2105,8 @@
 
 ```
 </details>
+
+### Switch
 
 <details>
 
