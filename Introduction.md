@@ -10,8 +10,8 @@ Le présent projet de sécurité vise à renforcer l'infrastructure technologiqu
 
 # Composition du groupe
 
-Julien Claerhout
-Justin Hespel Louis
-Alassane Wone
-Florian Scalais
+Julien Claerhout  
+Justin Hespel Louis  
+Alassane Wone  
+Florian Scalais  
 Louis
