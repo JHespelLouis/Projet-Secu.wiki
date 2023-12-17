@@ -4,7 +4,7 @@
 
 <details>
 
-<summary> Firewall </summary>
+<summary> Firewall interne du réseau</summary>
 
 ``` 
 <?xml version="1.0"?>
