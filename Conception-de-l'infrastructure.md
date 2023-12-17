@@ -9,9 +9,9 @@
 
 * La zone locale (LAN) est la zone la plus interne du réseau. Elle est composée des ordinateurs et des périphériques utilisés par les employés de l'entreprise.
 
-* La zone de confiance (Trusted zone) est la zone où sont stockées les données les plus sensibles de l'entreprise, telles que les fichiers clients et les données financières. La zone de confiance est protégée par un pare-feu.
+* La zone de confiance (Trusted zone) est la zone où sont stockées les données les plus sensibles de l'entreprise, telles que les fichiers clients et les données financières. La zone de confiance est protégée par un pare-feu pour empêcher les accès non autorisés.
 
-* La zone démilitarisée (DMZ) est la zone où sont hébergés les services Web et les applications accessibles depuis l'extérieur de l'entreprise. La DMZ est séparée de la LAN et de la zone de confiance par un pare-feu.
+* La zone démilitarisée (DMZ) est composée des serveurs qui hébergent les services Web et les applications accessibles depuis l'extérieur de l'entreprise. La DMZ est séparée de la LAN et de la zone de confiance par un pare-feu.
 
 * Internet est le réseau mondial qui connecte les ordinateurs du monde entier. Il est accessible depuis la DMZ.
 
