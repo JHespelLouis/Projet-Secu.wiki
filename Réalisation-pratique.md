@@ -1542,7 +1542,7 @@
 
 <details>
 
-<summary> Firewall interne du réseau</summary>
+<summary> Firewall de la DMZ</summary>
 
 ``` 
 yo
