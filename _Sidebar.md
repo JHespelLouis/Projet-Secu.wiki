@@ -8,10 +8,10 @@
 
 ## 2. Conception de l'infrastructure et réalisation pratique
 
-### [Conception de l'infrastructure](https://github.com/JHespelLouis/Projet-Secu/wiki/Conception-de-l'infrastructure)
+### [A) Conception de l'infrastructure](https://github.com/JHespelLouis/Projet-Secu/wiki/Conception-de-l'infrastructure)
 
-### [Réalisation pratique](https://github.com/JHespelLouis/Projet-Secu/wiki/Réalisation-pratique)
+### [B) Réalisation pratique](https://github.com/JHespelLouis/Projet-Secu/wiki/Réalisation-pratique)
 
 ## Conclusion
 
-### [Conclusion](https://github.com/JHespelLouis/Projet-Secu/wiki/Conclusion)
+### [A) Conclusion](https://github.com/JHespelLouis/Projet-Secu/wiki/Conclusion)
