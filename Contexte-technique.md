@@ -4,6 +4,7 @@
    collaboration pour offrir des consultations médicales personnalisées.
 
 2. Accueil et secrétariat médical  
+
    MediTech Belgica dispose d'un accueil où les patients peuvent
    prendre rendez-vous, poser des questions et obtenir des informations sur les services proposés.
    Deux secrétaires médicales sont présentes pour accueillir les patients et assurer le bon
