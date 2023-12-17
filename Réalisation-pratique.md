@@ -2,7 +2,8 @@
 
 ## Fichiers de configuration 
 
-* Firewall
+*<details>
+  <summary> Firewall </summary>
 ``` 
 <?xml version="1.0"?>
 <pfsense>
@@ -1535,7 +1536,7 @@
 </pfsense>
 
 ```
-
+</details>
 
 
 # Difficultés rencontrées et solutions apportées
