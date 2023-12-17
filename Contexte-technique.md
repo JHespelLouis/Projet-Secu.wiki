@@ -1,9 +1,9 @@
-1. Consultations médicales personnalisées
+### 1. Consultations médicales personnalisées
 
    Trois médecins généralistes travaillent en
    collaboration pour offrir des consultations médicales personnalisées.
 
-2. Accueil et secrétariat médical  
+### 2. Accueil et secrétariat médical  
 
    MediTech Belgica dispose d'un accueil où les patients peuvent
    prendre rendez-vous, poser des questions et obtenir des informations sur les services proposés.
