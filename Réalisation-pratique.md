@@ -1540,5 +1540,13 @@
 ```
 </details>
 
+<details>
+
+<summary> Firewall interne du réseau</summary>
+
+``` 
+yo
+```
+</details>
 
 # Difficultés rencontrées et solutions apportées
