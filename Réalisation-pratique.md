@@ -2,8 +2,8 @@
 
 ## Fichiers de configuration 
 
-*<details>
-  <summary> Firewall </summary>
+<details>
+<summary> Firewall </summary>
 ``` 
 <?xml version="1.0"?>
 <pfsense>
