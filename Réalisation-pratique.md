@@ -2406,3 +2406,7 @@ IncludeOptional sites-enabled/*.conf
 </details>
 
 # Difficultés rencontrées et solutions apportées
+
+Nous avons rencontré de nombreuses difficultés, en particulier lors de la collaboration en groupe. La contrainte principale résidait dans l'impossibilité de travailler simultanément en raison de nos horaires de travail similaires et de la machine virtuelle qui ne le permettait pas. Cette synchronisation limitée a compliqué la progression du projet, malgré nos efforts. De plus, la durée restante pour achever le projet semblait insuffisante compte tenu de la complexité des tâches restantes.
+
+Malgré le temps considérable que nous avons investi, il reste encore beaucoup à faire pour atteindre nos objectifs.
