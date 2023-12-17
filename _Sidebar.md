@@ -1,4 +1,4 @@
-##   Introduction et contexte technique
+##  1. Introduction et contexte technique
 
 ### [Introdution](https://github.com/JHespelLouis/Projet-Secu/wiki/Introduction)
 
@@ -6,7 +6,7 @@
 
 
 
-## Conception de l'infrastructure et réalisation pratique
+## 2. Conception de l'infrastructure et réalisation pratique
 
 ### [Conception de l'infrastructure](https://github.com/JHespelLouis/Projet-Secu/wiki/Conception-de-l'infrastructure)
 
