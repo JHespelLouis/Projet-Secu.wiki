@@ -2,7 +2,7 @@
 
 ## Fichiers de configuration 
 
-### Firewall
+### * Firewall
 
 <details>
 
@@ -2106,7 +2106,7 @@
 ```
 </details>
 
-### Switch
+### * Switch
 
 <details>
 
