@@ -12,7 +12,7 @@
 * Implémentation d'image docker
 
 ### Justin Hespel Louis
-*Elaboration de la structure générale du projet
-*Mise en place des serveurs Mysql
-*Mise en place des règles de pare-feu
-*Mise en place du serveur de fichiers Windows pour l'intranet et extranet
+* Elaboration de la structure générale du projet
+* Mise en place des serveurs Mysql
+* Mise en place des règles de pare-feu
+* Mise en place du serveur de fichiers Windows pour l'intranet et extranet
