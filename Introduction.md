@@ -14,4 +14,4 @@ Le présent projet de sécurité vise à renforcer l'infrastructure technologiqu
 * Justin Hespel Louis  
 * Alassane Wone  
 * Florian Scalais  
-* Louis
+* Louis Delaunois
