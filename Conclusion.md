@@ -18,4 +18,6 @@
 * Mise en place du serveur de fichiers Windows pour l'intranet et extranet
 
 ### Alasanne Wone
-* 
+
+* Mise en place des serveurs web interne et externe
+* Certificats https
