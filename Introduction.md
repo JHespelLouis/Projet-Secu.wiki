@@ -9,3 +9,9 @@ Le présent projet de sécurité vise à renforcer l'infrastructure technologiqu
 À travers ce projet, nous aspirons à créer un environnement numérique sûr et efficace, soutenant les divers services proposés par MediTech Belgica, tels que les consultations médicales personnalisées, la gestion administrative, et le partage sécurisé des dossiers médicaux.
 
 # Composition du groupe
+
+Julien Claerhout
+Justin Hespel Louis
+Alassane Wone
+Florian Scalais
+Louis
