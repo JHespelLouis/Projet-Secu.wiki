@@ -9,7 +9,11 @@
    prendre rendez-vous, poser des questions et obtenir des informations sur les services proposés.
    Deux secrétaires médicales sont présentes pour accueillir les patients et assurer le bon
    fonctionnement de l'établissement.
-3. Gestion administrative
+
+3. Gestion administrative  
+   En plus de l'accueil des patients, les secrétaires médicales s'occupent
+   de diverses tâches administratives, telles que la gestion des dossiers des patients, la facturation
+   des consultations et la coordination des rendez-vous
 
 4. Site web
 
