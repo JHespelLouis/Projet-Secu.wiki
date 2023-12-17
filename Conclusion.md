@@ -21,3 +21,9 @@
 
 * Mise en place des serveurs web interne et externe
 * Certificats https
+
+### Louis Delaunois
+
+* Réalisation du schéma d'infrastructure
+* Aide secondaire à l'élaboration de l'infrastructure globale
+* Aide secondaire à la communication avec lzs pages admin des FireWalls PfSense 
