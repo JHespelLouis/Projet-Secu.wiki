@@ -12,6 +12,7 @@
 * Implémentation d'image docker
 
 ### Justin Hespel Louis
+* Réalisation du schéma d'infrastructure
 * Elaboration de la structure générale du projet
 * Mise en place des serveurs Mysql
 * Mise en place des règles de pare-feu
