@@ -2144,9 +2144,11 @@
 
 
 ***
+### * **Serveur Web**
+
 <details>
 
-<summary> Serveur web interne </summary>
+<summary> Serveur Web interne </summary>
 
 ```
 <VirtualHost *:443>
