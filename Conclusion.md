@@ -16,3 +16,6 @@
 * Mise en place des serveurs Mysql
 * Mise en place des règles de pare-feu
 * Mise en place du serveur de fichiers Windows pour l'intranet et extranet
+
+### Alasanne Wone
+* 
