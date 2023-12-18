@@ -1,6 +1,6 @@
 # Topologie
 
-![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/4f8939b8-e3e5-4067-95b5-ffc245e69250)
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/93406828/8e4cc45c-d3b5-457c-a726-098b1dcc1e02)
 
 
 # Explication du schéma
