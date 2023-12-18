@@ -16,3 +16,13 @@
 Le réseau est également équipé d'un serveur DNS. Le serveur DNS est utilisé pour traduire les noms de domaine en adresses IP. Cela permet aux utilisateurs d'accéder aux sites Web et aux services en ligne en utilisant des noms de domaine plutôt que des adresses IP.
 
 Le réseau plusieurs protocoles pour communiquer entre les différents appareils. Les protocoles les plus utilisés sont TPC/IP et UDP. TCP/IP est utilisé pour les communications de données fiables, tandis que UDP est utilisé pour les communications de données non fiables.
+
+
+***
+
+# Diagramme de flux
+
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/fe47efad-c01c-43a6-a0b8-629b8a748c73)
+
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/9c07c71e-16ff-49d5-85a9-1e9f42037a9b)
+
