@@ -16,4 +16,4 @@ Nous aurions choisi le protocole WPA3 car protocole plus récent et plus sécuri
 
 ### VPN
 
-Un VPN pour fournir un accès Internet sécurisé aux employés qui travaillent à distance. Nous aurions utilisé OpenVPN comme protocole de sécurité car moins complexe à configurer qu'IPsec, plus flexible et plus performant. Nous pourrions utiliser une authentification à deux facteurs (2FA) qui obligerait les utilisateurs à entrer un code unique en plus de leur mot de passe.​
+Un VPN pour fournir un accès Internet sécurisé aux employés qui travaillent à distance. Il doit être connecter à notre réseau privé. Nous aurions utilisé OpenVPN comme protocole de sécurité car moins complexe à configurer qu'IPsec, plus flexible et plus performant. Nous pourrions utiliser une authentification à deux facteurs (2FA) qui obligerait les utilisateurs à entrer un code unique en plus de leur mot de passe.​
