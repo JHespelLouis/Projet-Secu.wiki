@@ -1,5 +1,7 @@
 # Configuration GNS3
 
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/115146900/c55974b0-96b0-47f6-bfca-428d7f22d21c)
+
 ## Fichiers de configuration 
 
 ### * **Firewall**
