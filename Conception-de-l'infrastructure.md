@@ -22,7 +22,8 @@ Le réseau plusieurs protocoles pour communiquer entre les différents appareils
 
 # Diagramme de flux
 
-![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/8f8f3e22-a08f-4353-bcef-8b3d112d1152)
+
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/37d64f5f-00a8-4d91-b3d3-069fd14d44f1)
 
 
 
