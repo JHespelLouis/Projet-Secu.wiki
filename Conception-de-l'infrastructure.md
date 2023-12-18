@@ -25,5 +25,13 @@ Le réseau plusieurs protocoles pour communiquer entre les différents appareils
 
 ![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/37d64f5f-00a8-4d91-b3d3-069fd14d44f1)
 
+* Rouge HTTPS (443) TCP
+* Mauve DNS (53) UDP
+* Orange DHCP (68) UDP
+* Rose DHCP (67) UDP
+* Bleu SMB (445) TCP
+* Gris Kerberos (88) TCP
+       LDAP (398) TCP
+       LDAPS (636) TCP
 
 
