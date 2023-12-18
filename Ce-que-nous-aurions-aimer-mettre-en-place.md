@@ -11,3 +11,7 @@ Nous aurions choisi le protocole WPA3 car protocole plus récent et plus sécuri
 
           * Protection contre les attaques par force brute: WPA2 est vulnérable aux attaques par force brute, tandis que WPA3 est plus résistant aux 
             attaques par force brute.
+
+***
+
+### VPN
