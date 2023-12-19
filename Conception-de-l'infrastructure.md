@@ -10,7 +10,6 @@
 
 * La zone démilitarisée (DMZ) est composée des serveurs qui hébergent les services Web et les applications accessibles depuis l'extérieur de l'entreprise. La DMZ est séparée de la LAN et de la zone de confiance par un pare-feu.
 
-* Internet est le réseau mondial qui connecte les ordinateurs du monde entier. Il est accessible depuis la DMZ.
 
 Le réseau est également équipé d'un serveur DNS. Le serveur DNS est utilisé pour traduire les noms de domaine en adresses IP. Cela permet aux utilisateurs d'accéder aux sites Web et aux services en ligne en utilisant des noms de domaine plutôt que des adresses IP.
 
