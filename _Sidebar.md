@@ -12,7 +12,7 @@
 
 * [Réalisation pratique](https://github.com/JHespelLouis/Projet-Secu/wiki/Réalisation-pratique)
 
-* [Ce que nous aurions aimer mettre en place](https://github.com/JHespelLouis/Projet-Secu/wiki/Ce-que-nous-aurions-aim%C3%A9-mettre-en-place)
+* [Ce que nous aurions aimés mettre en place](https://github.com/JHespelLouis/Projet-Secu/wiki/Ce-que-nous-aurions-aim%C3%A9-mettre-en-place)
 
 ## Conclusion
 
