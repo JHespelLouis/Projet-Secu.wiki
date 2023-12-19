@@ -12,7 +12,6 @@
 
 
 ![image](https://github.com/JHespelLouis/Projet-Secu/assets/93406828/ecbd7152-acb7-41a1-9848-62185788bc16)
-![image](https://github.com/JHespelLouis/Projet-Secu/assets/93406828/cb571a6d-1c07-4b63-9e5d-0cbabd28b300)
 ![image](https://github.com/JHespelLouis/Projet-Secu/assets/93406828/9e00ed21-9518-4a74-890f-21d442c5b7f9)
 ![image](https://github.com/JHespelLouis/Projet-Secu/assets/93406828/1c650349-f2f6-4fb7-8829-df1f0f376cf9)
 ![image](https://github.com/JHespelLouis/Projet-Secu/assets/93406828/98625422-82ef-4516-ad68-e1dd105fb7d9)
