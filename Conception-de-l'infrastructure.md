@@ -20,8 +20,8 @@ Le réseau plusieurs protocoles pour communiquer entre les différents appareils
 
 # Diagramme de flux
 
+![image](https://github.com/JHespelLouis/Projet-Secu/assets/93406828/cde9e89e-9f09-471e-acae-88036e239837)
 
-![image](https://github.com/JHespelLouis/Projet-Secu/assets/127421223/37d64f5f-00a8-4d91-b3d3-069fd14d44f1)
 
 * Rouge HTTPS (443) TCP
 * Mauve DNS (53) UDP
