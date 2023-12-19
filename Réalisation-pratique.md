@@ -1,6 +1,6 @@
 # Configuration GNS3
 
-![image](https://github.com/JHespelLouis/Projet-Secu/assets/115146900/c55974b0-96b0-47f6-bfca-428d7f22d21c)
+![Capture d'écran 2023-12-19 154600](https://github.com/JHespelLouis/Projet-Secu/assets/115146900/e10c796e-bc58-4ae2-84b7-731815e71d35)
 
 ## Fichiers de configuration 
 
